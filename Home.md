@@ -31,8 +31,6 @@ Below is a list of resources (in person and online) that you can use to learn to
 - http://codecombat.com
 - http://code.org
 - http://www.alice.org
-
-## Online schools ##
 - https://www.udacity.com/ 
 - https://www.khanacademy.org/ 
 
