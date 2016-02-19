@@ -10,7 +10,7 @@ Below is a list of resources (in person and online) that you can use to learn to
 
 ## Online coding lessons/resources ##
 - http://www.w3schools.com/
-- https://github.com/NicoleSchwartz/KTU_Feb_2015_Begi…
+- https://github.com/NicoleSchwartz/KTU_Feb_2015_Beginning_HTML
 - https://github.com/NicoleSchwartz/soft-circuits
 - http://pygame.org/
 - https://www.codingame.com/start
