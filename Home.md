@@ -33,6 +33,7 @@ Below is a list of resources (in person and online) that you can use to learn to
 - http://www.alice.org
 - https://www.udacity.com/ 
 - https://www.khanacademy.org/ 
+- http://www.codewarriorsgame.com/
 
 ## Books ##
 - https://www.nostarch.com/ books (have ones for kids)
