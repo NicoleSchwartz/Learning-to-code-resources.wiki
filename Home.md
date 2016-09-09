@@ -9,12 +9,10 @@ Below is a list of resources (in person and online) that you can use to learn to
 <https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/Online-coding-lessons-and-resources>
 
 ## Books ##
-- https://www.nostarch.com/ books (have ones for kids)
-- http://www.aliceprogramming.net/ 
+<https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/Books>
 
 ## iPad specific ##
-- Hopscotch
-- https://www.tynker.com/ (Paid sub)
+<https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/iPad-specific>
 
 ## Learning about coding securely or becoming a code breaker ## 
 - https://trailofbits.github.io/ctf/
@@ -30,4 +28,4 @@ Below is a list of resources (in person and online) that you can use to learn to
 - Hack Kids at BSides DC and DE and more http://securitybsides.com/ 
 
 ## Other Resource Lists ##
-- http://www.edutopia.org/blog/teach-kids-coding-resources-parents-matt-davis
+- <http://www.edutopia.org/blog/teach-kids-coding-resources-parents-matt-davis>
