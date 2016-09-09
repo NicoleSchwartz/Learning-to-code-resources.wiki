@@ -1,4 +1,4 @@
-## Learning about coding securely or becoming a code breaker ## 
+## Learning about coding securely or becoming a code breaker
 - https://trailofbits.github.io/ctf/
 - https://kitctf.de/learning/ 
 - https://exploit-exercises.com/ 
