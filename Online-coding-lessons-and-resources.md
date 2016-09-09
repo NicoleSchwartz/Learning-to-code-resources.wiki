@@ -1,0 +1,26 @@
+## Online coding lessons/resources ##
+- http://www.w3schools.com/
+- https://github.com/NicoleSchwartz/KTU_Feb_2015_Beginning_HTML
+- https://github.com/NicoleSchwartz/soft-circuits
+- http://pygame.org/
+- https://www.codingame.com/start
+- https://www.hackerrank.com
+- https://www.topcoder.com/ - bit older
+- https://projecteuler.net/ - bit older, more math focused
+- https://www.codecademy.com/
+- https://teamtreehouse.com/
+- https://scratch.mit.edu/
+- https://studio.code.org/
+- https://www.madewithcode.com/home/ (geared towards girls)
+- http://www.kodugamelab.com/ 
+- http://hackr.io/ 
+- http://www.freecodecamp.com/ 
+- http://railsforzombies.org/ 
+- http://playpiper.com/ PIPER IS A COMPUTER KIT FOR KIDS TO LEARN ENGINEERING THROUGH MINECRAFT
+- http://tutorialspoint.com/ 
+- http://codecombat.com
+- http://code.org
+- http://www.alice.org
+- https://www.udacity.com/ 
+- https://www.khanacademy.org/ 
+- http://www.codewarriorsgame.com/
