@@ -1,0 +1,12 @@
+## Learning about coding securely or becoming a code breaker ## 
+- https://trailofbits.github.io/ctf/
+- https://kitctf.de/learning/ 
+- https://exploit-exercises.com/ 
+- http://pwnable.kr/ 
+- https://google-gruyere.appspot.com/ 
+- http://overthewire.org/wargames/ 
+- https://www.hacking-lab.com/index.html 
+- http://www.potatopla.net/crypto/ 
+- http://www.securitytube.net/ 
+- http://www.hackthissite.org/pages/index/index.php 
+- Hack Kids at BSides DC and DE and more http://securitybsides.com/
