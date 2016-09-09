@@ -2,11 +2,8 @@
 
 Below is a list of resources (in person and online) that you can use to learn to code
 
-## Local (Blacksburg) in person events ##
-- http://letscodeblacksburg.com/
-- http://kidstechuniversity.vbi.vt.edu/
-- http://www.100girlsofcode.com/new-river-valley-va.html
-- https://www.facebook.com/blacksburgcoderdojo/
+## Local (Blacksburg) in person ##
+<https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/Blacksburg-in-person>
 
 ## Online coding lessons/resources ##
 - http://www.w3schools.com/
