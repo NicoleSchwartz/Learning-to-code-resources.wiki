@@ -8,6 +8,9 @@ Below is a list of resources (in person and online) that you can use to learn to
 ## Online coding lessons/resources ##
 <https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/Online-coding-lessons-and-resources>
 
+## HTML / Web Hosting ##
+<https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/HTML-and-Web-Hosting>
+
 ## Books ##
 <https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/Books>
 
@@ -15,17 +18,7 @@ Below is a list of resources (in person and online) that you can use to learn to
 <https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/iPad-specific>
 
 ## Learning about coding securely or becoming a code breaker ## 
-- https://trailofbits.github.io/ctf/
-- https://kitctf.de/learning/ 
-- https://exploit-exercises.com/ 
-- http://pwnable.kr/ 
-- https://google-gruyere.appspot.com/ 
-- http://overthewire.org/wargames/ 
-- https://www.hacking-lab.com/index.html 
-- http://www.potatopla.net/crypto/ 
-- http://www.securitytube.net/ 
-- http://www.hackthissite.org/pages/index/index.php 
-- Hack Kids at BSides DC and DE and more http://securitybsides.com/ 
+<https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/Secure-Coding-or-Information-Security>
 
 ## Other Resource Lists ##
 - <http://www.edutopia.org/blog/teach-kids-coding-resources-parents-matt-davis>
