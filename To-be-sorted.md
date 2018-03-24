@@ -1,3 +1,21 @@
+* @jamonholmgren
+My 13 year old son accidentally installed a Windows malware instead of downloading a game. I helped him (mostly) clean it up and then sent him to @SwiftOnSecurity's http://decentsecurity.com  to get an education. "Everyone can be secure."
+https://twitter.com/jamonholmgren/status/976304971275628544
+
+* @Oddvarmoe
+I often/still find Group Policy Preferences passwords when I do my pentests. 
+To check if you have this present in your domain you can run this command: 
+
+findstr /S /I cpassword \\<FQDN>\sysvol\<FQDN>\policies\*.xml
+
+A great write-up here by @PyroTek3
+
+https://adsecurity.org/?p=2288 https://twitter.com/Oddvarmoe/status/974216632821264384
+
+* @Evil_Mog
+Pro Tip: iPXE https://ipxe.org/  is a useful pentest tool, mainly because its DHCP client is super handy for discovering WDS parameters or pretending to be a phone or or or, its like a tfp, pxe, dhcp swiss army knife
+https://twitter.com/Evil_Mog/status/975594593767981056
+
 * A great repository created by @mubix on how to get your start in InfoSec! http://bit.ly/2FG9NWe  (via @indi303) https://gist.github.com/mubix/5737a066c8845d25721ec4bf3139fd31 https://twitter.com/securityerrata/status/952943963941437440
 
 * David Longenecker ‏@dnlongen
