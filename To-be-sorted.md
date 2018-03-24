@@ -4,13 +4,7 @@ https://twitter.com/jamonholmgren/status/976304971275628544
 
 * @Oddvarmoe
 I often/still find Group Policy Preferences passwords when I do my pentests. 
-To check if you have this present in your domain you can run this command: 
-
-findstr /S /I cpassword \\<FQDN>\sysvol\<FQDN>\policies\*.xml
-
-A great write-up here by @PyroTek3
-
-https://adsecurity.org/?p=2288 https://twitter.com/Oddvarmoe/status/974216632821264384
+To check if you have this present in your domain you can run this command: findstr /S /I cpassword \\<FQDN>\sysvol\<FQDN>\policies\*.xml | A great write-up here by @PyroTek3 https://adsecurity.org/?p=2288 https://twitter.com/Oddvarmoe/status/974216632821264384
 
 * @Evil_Mog
 Pro Tip: iPXE https://ipxe.org/  is a useful pentest tool, mainly because its DHCP client is super handy for discovering WDS parameters or pretending to be a phone or or or, its like a tfp, pxe, dhcp swiss army knife
