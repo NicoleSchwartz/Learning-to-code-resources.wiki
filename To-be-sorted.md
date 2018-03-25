@@ -1,3 +1,11 @@
+* @NerdPyle
+Very important bookmark, IT peeps: https://docs.microsoft.com/en-us/previous-versions/windows/ …
+It's the archive all Win7/8, Windows Server 2012/2008/2003/R2, etc. info previously in TechNet. That legacy content isn't searchable from Google or Bing. It is searchable *on the archive pages* tho.
+https://twitter.com/NerdPyle/status/974789080700481536
+
+* @Wired_Pulse
+Do you use PowerShell and enjoy DFIR? Well try your hand at the over 90 challenges in PoSh Hunter, the Threat Hunting with PowerShell CTF. Each challenge was developed with realistic scenarios in mind that anyone in this field would or could encounter. http://www.posh-hunter.underthewire.tech https://twitter.com/Wired_Pulse/status/976947830282694656
+
 * @jamonholmgren
 My 13 year old son accidentally installed a Windows malware instead of downloading a game. I helped him (mostly) clean it up and then sent him to @SwiftOnSecurity's http://decentsecurity.com  to get an education. "Everyone can be secure."
 https://twitter.com/jamonholmgren/status/976304971275628544
