@@ -9,4 +9,5 @@
 - http://www.potatopla.net/crypto/ 
 - http://www.securitytube.net/ 
 - http://www.hackthissite.org/pages/index/index.php 
+- https://www.hackthebox.eu/
 - Hack Kids at BSides DC and DE and more http://securitybsides.com/
