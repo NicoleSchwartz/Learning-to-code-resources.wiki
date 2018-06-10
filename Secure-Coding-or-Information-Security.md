@@ -11,3 +11,6 @@
 - http://www.hackthissite.org/pages/index/index.php 
 - https://www.hackthebox.eu/
 - Hack Kids at BSides DC and DE and more http://securitybsides.com/
+
+## Books
+- Building Virtual Machine Labs: A Hands-On Guide by Mr. Tony V Robinson 
