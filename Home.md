@@ -25,6 +25,7 @@ Below is a list of resources (in person and online) that you can use to learn to
 - <https://github.com/Kinimiwar/Penetration-Testing>
 - <https://github.com/The-Art-of-Hacking/art-of-hacking>
 - <http://chrissanders.org/2018/05/large-captures1-colorizing-wireshark/>
+- <https://twitter.com/codewarz_ninja>
 
 ## Hardware too ##
 - <http://www.blackroomsec.com/private-dm-on-learning-hardware-hacking/>
