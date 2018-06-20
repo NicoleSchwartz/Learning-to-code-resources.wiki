@@ -23,3 +23,6 @@ Below is a list of resources (in person and online) that you can use to learn to
 ## Other Resource Lists ##
 - <http://www.edutopia.org/blog/teach-kids-coding-resources-parents-matt-davis>
 - <https://github.com/Kinimiwar/Penetration-Testing>
+
+## Hardware too ##
+- <http://www.blackroomsec.com/private-dm-on-learning-hardware-hacking/>
