@@ -14,3 +14,6 @@
 
 ## Books
 - Building Virtual Machine Labs: A Hands-On Guide by Mr. Tony V Robinson 
+
+## YouTube
+- https://www.youtube.com/playlist?list=PLA0KjbvtokvdQTIQRfKbJQgWotf1XKJsy
