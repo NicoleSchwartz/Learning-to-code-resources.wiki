@@ -24,3 +24,4 @@
 - https://www.udacity.com/ 
 - https://www.khanacademy.org/ 
 - http://www.codewarriorsgame.com/
+- https://learncodethehardway.org/
