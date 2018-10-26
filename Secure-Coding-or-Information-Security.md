@@ -17,3 +17,12 @@
 
 ## YouTube
 - SQL Injection https://www.youtube.com/playlist?list=PLA0KjbvtokvdQTIQRfKbJQgWotf1XKJsy
+
+## RE
+- https://hshrzd.wordpress.com/how-to-start/
+- https://www.reddit.com/r/ReverseEngineering/
+- https://www.malwaretech.com/
+- https://twitter.com/MalwareTechLab
+- https://www.youtube.com/c/MalwareTechBlog
+- https://twitter.com/MalwareTechBlog
+- https://www.patreon.com/MalwareTech/posts
