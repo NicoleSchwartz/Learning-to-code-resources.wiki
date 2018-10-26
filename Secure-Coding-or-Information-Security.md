@@ -18,11 +18,20 @@
 ## YouTube
 - SQL Injection https://www.youtube.com/playlist?list=PLA0KjbvtokvdQTIQRfKbJQgWotf1XKJsy
 
+## wireless
+- https://www.youtube.com/channel/UCJhlW698__Zic9y3Jc3T99w
+- https://twitter.com/FrustratedITGuy 
+- https://twitter.com/WiFi_Village 
+- https://wirelessvillage.ninja/ 
+- https://twitter.com/wctf_us
+
 ## RE
 - https://hshrzd.wordpress.com/how-to-start/
 - https://www.reddit.com/r/ReverseEngineering/
+## RE Malwaretech
+- https://www.malwaretech.com/beginner-malware-reversing-challenges
+- https://www.youtube.com/c/MalwareTechBlog
 - https://www.malwaretech.com/
 - https://twitter.com/MalwareTechLab
-- https://www.youtube.com/c/MalwareTechBlog
 - https://twitter.com/MalwareTechBlog
 - https://www.patreon.com/MalwareTech/posts
