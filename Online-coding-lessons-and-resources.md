@@ -25,5 +25,4 @@
 - https://www.khanacademy.org/ 
 - http://www.codewarriorsgame.com/
 - https://learncodethehardway.org/
-- http://code.org
 - https://www.w3schools.com/
