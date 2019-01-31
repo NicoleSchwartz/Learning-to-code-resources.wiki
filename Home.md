@@ -26,6 +26,7 @@ Below is a list of resources (in person and online) that you can use to learn to
 - <https://github.com/The-Art-of-Hacking/art-of-hacking>
 - <http://chrissanders.org/2018/05/large-captures1-colorizing-wireshark/>
 - <https://twitter.com/codewarz_ninja>
+- <https://f0rb1dd3n.com/ir0nin/k1dz.php>
 
 ## Hardware too ##
 - <http://www.blackroomsec.com/private-dm-on-learning-hardware-hacking/>
