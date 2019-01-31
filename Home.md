@@ -27,6 +27,9 @@ Below is a list of resources (in person and online) that you can use to learn to
 - <http://chrissanders.org/2018/05/large-captures1-colorizing-wireshark/>
 - <https://twitter.com/codewarz_ninja>
 - <https://f0rb1dd3n.com/ir0nin/k1dz.php>
+- Media Literacy <https://www.youtube.com/playlist?list=PL8dPuuaLjXtM6jSpzb5gMNsx9kdmqBfmY>
+- Comp Sci Intro <https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo>
+- Crash Course Navigating Digital Information <https://www.youtube.com/playlist?list=PLH2l6uzC4UEXA16X3eHd8DEGIlBV0ctqP>
 
 ## Hardware too ##
 - <http://www.blackroomsec.com/private-dm-on-learning-hardware-hacking/>
