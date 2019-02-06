@@ -29,6 +29,7 @@
 ## RE
 - https://hshrzd.wordpress.com/how-to-start/
 - https://www.reddit.com/r/ReverseEngineering/
+
 ## RE Malwaretech
 - https://www.malwaretech.com/beginner-malware-reversing-challenges
 - https://www.youtube.com/c/MalwareTechBlog
@@ -36,3 +37,6 @@
 - https://twitter.com/MalwareTechLab
 - https://twitter.com/MalwareTechBlog
 - https://www.patreon.com/MalwareTech/posts
+
+## IR
+- https://aboutdfir.com/challenges-ctfs/
