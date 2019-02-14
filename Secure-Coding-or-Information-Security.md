@@ -12,6 +12,8 @@
 - https://www.hackthebox.eu/
 - Hack Kids at BSides DC and DE and more http://securitybsides.com/
 - http://www.porcupine.org/satan/admin-guide-to-cracking.html
+- https://twitter.com/RealTryHackMe
+- http://pwnable.xyz
 
 ## Books
 - Building Virtual Machine Labs: A Hands-On Guide by Mr. Tony V Robinson 
