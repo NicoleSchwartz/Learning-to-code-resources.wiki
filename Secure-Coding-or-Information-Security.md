@@ -43,6 +43,9 @@
 ## IR
 - https://aboutdfir.com/challenges-ctfs/
 
+## XSS
+- https://unescape-room.jobertabma.nl/
+
 ## CTF
 
 ## Wireless CTF
