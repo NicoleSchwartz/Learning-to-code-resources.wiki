@@ -1,3 +1,30 @@
+## RE Reverse Engineering
+- https://hshrzd.wordpress.com/how-to-start/
+- https://www.reddit.com/r/ReverseEngineering/
+
+## RE Malwaretech
+- https://www.malwaretech.com/beginner-malware-reversing-challenges
+- https://www.youtube.com/c/MalwareTechBlog
+- https://www.malwaretech.com/
+- https://twitter.com/MalwareTechLab
+- https://twitter.com/MalwareTechBlog
+- https://www.patreon.com/MalwareTech/posts
+
+## IR
+- https://aboutdfir.com/challenges-ctfs/
+
+## XSS
+- https://unescape-room.jobertabma.nl/
+
+## CTF
+
+## Wireless CTF
+- https://www.youtube.com/channel/UCJhlW698__Zic9y3Jc3T99w
+- https://twitter.com/FrustratedITGuy 
+- https://twitter.com/WiFi_Village 
+- https://wirelessvillage.ninja/ 
+- https://twitter.com/wctf_us
+
 ## Learning about coding securely or becoming a code breaker
 - https://trailofbits.github.io/ctf/
 - https://kitctf.de/learning/ 
@@ -20,35 +47,6 @@
 
 ## YouTube
 - SQL Injection https://www.youtube.com/playlist?list=PLA0KjbvtokvdQTIQRfKbJQgWotf1XKJsy
-
-## wireless
-- https://www.youtube.com/channel/UCJhlW698__Zic9y3Jc3T99w
-- https://twitter.com/FrustratedITGuy 
-- https://twitter.com/WiFi_Village 
-- https://wirelessvillage.ninja/ 
-- https://twitter.com/wctf_us
-
-## RE
-- https://hshrzd.wordpress.com/how-to-start/
-- https://www.reddit.com/r/ReverseEngineering/
-
-## RE Malwaretech
-- https://www.malwaretech.com/beginner-malware-reversing-challenges
-- https://www.youtube.com/c/MalwareTechBlog
-- https://www.malwaretech.com/
-- https://twitter.com/MalwareTechLab
-- https://twitter.com/MalwareTechBlog
-- https://www.patreon.com/MalwareTech/posts
-
-## IR
-- https://aboutdfir.com/challenges-ctfs/
-
-## XSS
-- https://unescape-room.jobertabma.nl/
-
-## CTF
-
-## Wireless CTF
 
 ## Resource Lists
 - https://www.yegsec.ca/resources/
