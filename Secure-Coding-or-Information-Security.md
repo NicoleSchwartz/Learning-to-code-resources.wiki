@@ -49,3 +49,6 @@
 ## CTF
 
 ## Wireless CTF
+
+## Resource Lists
+- https://www.yegsec.ca/resources/
