@@ -17,6 +17,7 @@
 - https://unescape-room.jobertabma.nl/
 
 ## CTF
+- https://github.com/GirlsTakingOver/CTF-Circle-Resources
 
 ## Wireless CTF
 - https://www.youtube.com/channel/UCJhlW698__Zic9y3Jc3T99w
