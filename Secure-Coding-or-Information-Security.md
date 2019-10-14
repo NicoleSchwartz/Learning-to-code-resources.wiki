@@ -57,3 +57,6 @@
 - https://www.youtube.com/watch?v=zGw_xKF47T0&app=desktop The Container Operator's Manual - Velocity NY 2018 @alicegoldfuss
 - https://www.youtube.com/watch?v=vTgQLzeBfRU&app=desktop Hacking and Hardening Kubernetes Clusters by Example [I] - Brad Geesaman, Symantec @bradgeesaman
 - https://docs.google.com/presentation/d/1u6S1ycs8DURORf6S9XYKjP56oszJpouOca6xlkH9ILs/edit#slide=id.p Hack you a koober netty for great good - Dino Dai Zovi @dinodaizovi
+
+## Reading - not technical
+- https://www.nist.gov/news-events/news/2018/10/cybersecurity-everyones-job
