@@ -18,6 +18,8 @@
 
 ## CTF
 - https://github.com/GirlsTakingOver/CTF-Circle-Resources
+- https://trailofbits.github.io/ctf/
+- https://kitctf.de/learning/ 
 
 ## Wireless CTF
 - https://www.youtube.com/channel/UCJhlW698__Zic9y3Jc3T99w
@@ -27,8 +29,7 @@
 - https://twitter.com/wctf_us
 
 ## Learning about coding securely or becoming a code breaker
-- https://trailofbits.github.io/ctf/
-- https://kitctf.de/learning/ 
+- https://www.hacksplaining.com/
 - https://exploit-exercises.com/ 
 - http://pwnable.kr/ 
 - https://google-gruyere.appspot.com/ 
