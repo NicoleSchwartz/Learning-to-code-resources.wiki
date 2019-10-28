@@ -52,6 +52,7 @@
 
 ## Resource Lists
 - https://www.yegsec.ca/resources/
+- http://opensecuritytraining.info/
 
 ## Containers / Kubernetes
 - https://www.youtube.com/watch?v=zGw_xKF47T0&app=desktop The Container Operator's Manual - Velocity NY 2018 @alicegoldfuss
