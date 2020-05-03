@@ -1,4 +1,5 @@
 ## Online coding lessons/resources ##
+- dev.to
 - http://www.w3schools.com/
 - https://github.com/NicoleSchwartz/KTU_Feb_2015_Beginning_HTML
 - https://github.com/NicoleSchwartz/soft-circuits
