@@ -29,6 +29,7 @@
 - https://twitter.com/wctf_us
 
 ## Learning about coding securely or becoming a code breaker
+- https://www.hoppersroppers.org/training.html
 - https://www.hacksplaining.com/
 - https://exploit-exercises.com/ 
 - http://pwnable.kr/ 
