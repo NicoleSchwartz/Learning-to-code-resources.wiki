@@ -2,8 +2,14 @@
 
 Below is a list of resources (in person and online) that you can use to learn to code
 
-## Local (Blacksburg) in person ##
+## In person ##
+
+### Blacksburg ###
 <https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/Blacksburg-in-person>
+
+### NYC ###
+<https://codelandconf.com/>
+<>
 
 ## Online coding lessons/resources ##
 <https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/Online-coding-lessons-and-resources>
