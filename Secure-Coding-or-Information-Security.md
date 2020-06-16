@@ -1,3 +1,11 @@
+## General Developer
+- https://securecodewarrior.com/
+- https://www.securityjourney.com/
+- https://manicode.com/
+- vdalabs.com
+- CodeBashing
+- Hunter2
+
 ## RE Reverse Engineering
 - https://hshrzd.wordpress.com/how-to-start/
 - https://www.reddit.com/r/ReverseEngineering/
