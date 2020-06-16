@@ -2,7 +2,7 @@
 - https://securecodewarrior.com/
 - https://www.securityjourney.com/
 - https://manicode.com/
-- vdalabs.com
+- https://vdalabs.com
 - CodeBashing
 - Hunter2
 
