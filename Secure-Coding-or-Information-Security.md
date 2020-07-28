@@ -79,4 +79,4 @@
 - https://github.com/bitquark/dnspop
 - https://hunter.io/
 #### OSINT Tools
-- recon-ng 
+- recon-ng (modules load mx)
