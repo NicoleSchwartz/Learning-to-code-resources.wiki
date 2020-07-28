@@ -127,3 +127,6 @@
 - https://www.textverified.com/Buy/#calc
 - google voice often blocked
 - cheap pre-paid android, mint mobile sims and sim swap
+- Twilio doesn't work for SMS verification
+- https://www.ghostbymcafee.com/ghostesim/
+- https://www.alfa.com.tw/products_detail/358.htm
