@@ -110,6 +110,6 @@
 
 #### Mapping / Organization
 - https://hunch.ly/
-- coggle.it
+- https://coggle.it/
 - https://www.maltego.com
 - https://www.thebrain.com/
