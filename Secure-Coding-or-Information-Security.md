@@ -75,8 +75,8 @@
 - IMagga https://imagga.com/
 - https://dnsdumpster.com/
 - https://mxtoolbox.com/
-- https://www.riskiq.com/
+- https://www.riskiq.com/ - https://community.riskiq.com/home
 - https://github.com/bitquark/dnspop
 - https://hunter.io/
 #### OSINT Tools
-- recon-ng
+- recon-ng 
