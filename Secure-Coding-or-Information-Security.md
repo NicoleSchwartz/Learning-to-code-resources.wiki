@@ -79,4 +79,4 @@
 - https://github.com/bitquark/dnspop
 - https://hunter.io/
 #### OSINT Tools
-- recon-ng (modules load mx)
+- recon-ng (modules load mx, ~all is soft fail, -all is hard fail)
