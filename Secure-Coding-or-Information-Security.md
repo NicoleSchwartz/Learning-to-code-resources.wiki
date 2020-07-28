@@ -79,8 +79,16 @@
 - https://github.com/bitquark/dnspop
 - https://hunter.io/
 - https://www.metacrawler.com/
+
 #### Google Dorks
 - https://www.pentest-lupin.com/blog.html & https://archive.org/details/hopeconf2020/20200727_1800_How_to_Hack_Your_Way_in_a_Comedy_Show.mp4
+- site:<domain> filetype:pdf 555-867-
+- https://exposingtheinvisible.org/guides/google-dorking/
+- https://www.blackhat.com/presentations/bh-europe-05/BH_EU_05-Long.pdf
+- http://pdf.textfiles.com/security/googlehackers.pdf
+- https://www.sciencedirect.com/topics/computer-science/google-hacking
+- https://www.exploit-db.com/google-hacking-database
+
 #### OSINT Tools
 - recon-ng (modules load mx, ~all is soft fail, -all is hard fail)
 - wiki leaker https://medium.com/@_C_3PJoe/introducing-wikileaker-an-osint-tool-for-searching-wikileaks-92f77c6e895d (modules load wikil /n options set /n SOURCE <domain> /n run)
