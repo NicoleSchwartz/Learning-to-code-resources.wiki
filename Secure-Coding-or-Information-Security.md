@@ -107,6 +107,8 @@
 #### OSINT Tools
 - recon-ng (modules load mx, ~all is soft fail, -all is hard fail)
 - wiki leaker https://medium.com/@_C_3PJoe/introducing-wikileaker-an-osint-tool-for-searching-wikileaks-92f77c6e895d (modules load wikil /n options set /n SOURCE <domain> /n run)
+
+#### Mapping / Organization
 - https://hunch.ly/
 - coggle.it
 - https://www.maltego.com
