@@ -85,14 +85,14 @@
 - https://www.melissa.com/v2/lookups/propertyviewer/zipcode/?zipcode=
 - https://www.truepeoplesearch.com/
 - https://www.familytreenow.com/
-- https://portaldir.ct.gov/sots/LookUp.aspx
+- look for voter registration if you know an area https://portaldir.ct.gov/sots/LookUp.aspx
 - https://www.fastpeoplesearch.com/
 - https://www.fastbackgroundcheck.com/
 - https://www.privacyduck.com/
 - https://intelx.io/
 - https://inteltechniques.com/data/workbook.pdf
 - https://lifehacker.com/how-to-opt-out-of-the-most-popular-people-search-sites-1791536533
-- https://www.mytaxbill.org/inet/bill/search.do;jsessionid=B0F7AB59E62B0334B022A7090DCEC06D
+- look for tax records (pubic) https://www.mytaxbill.org/inet/bill/search.do;jsessionid=B0F7AB59E62B0334B022A7090DCEC06D
 - https://haveibeenpwned.com/
 
 #### Google Dorks
