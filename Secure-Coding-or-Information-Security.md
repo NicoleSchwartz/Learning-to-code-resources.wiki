@@ -116,4 +116,14 @@
 - https://www.thebrain.com/
 
 #### Soc aka sock
-- https://thispersondoesnotexist.com/
+- https://thispersondoesnotexist.com/ - warning too symmetrical and easily detected
+- http://sandlab.cs.uchicago.edu/fawkes/
+
+#### Voice Changing Software
+- https://www.nchsoftware.com/voicechanger/index.html
+- modulate.ai
+
+#### SMS
+- https://www.textverified.com/Buy/#calc
+- google voice often blocked
+- cheap pre-paid android, mint mobile sims and sim swap
