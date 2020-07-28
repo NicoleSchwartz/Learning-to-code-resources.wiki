@@ -91,6 +91,9 @@
 - https://www.privacyduck.com/
 - https://intelx.io/
 - https://inteltechniques.com/data/workbook.pdf
+- https://lifehacker.com/how-to-opt-out-of-the-most-popular-people-search-sites-1791536533
+- https://www.mytaxbill.org/inet/bill/search.do;jsessionid=B0F7AB59E62B0334B022A7090DCEC06D
+- https://haveibeenpwned.com/
 
 #### Google Dorks
 - https://www.pentest-lupin.com/blog.html & https://archive.org/details/hopeconf2020/20200727_1800_How_to_Hack_Your_Way_in_a_Comedy_Show.mp4
