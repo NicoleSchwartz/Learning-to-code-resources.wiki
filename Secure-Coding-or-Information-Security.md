@@ -70,3 +70,6 @@
 
 ## Reading - not technical
 - https://www.nist.gov/news-events/news/2018/10/cybersecurity-everyones-job
+
+### OSINT
+- IMagga https://imagga.com/
