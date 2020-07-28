@@ -115,5 +115,5 @@
 - https://www.maltego.com
 - https://www.thebrain.com/
 
-#### Sock
+#### Soc aka sock
 - https://thispersondoesnotexist.com/
