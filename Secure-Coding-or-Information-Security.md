@@ -78,3 +78,5 @@
 - https://www.riskiq.com/
 - https://github.com/bitquark/dnspop
 - https://hunter.io/
+#### OSINT Tools
+- recon-ng
