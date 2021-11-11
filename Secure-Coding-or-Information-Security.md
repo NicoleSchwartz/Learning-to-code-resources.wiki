@@ -1,3 +1,6 @@
+## General Infosec
+- https://teachyourselfinfosec.com/
+
 ## General Developer
 - https://securecodewarrior.com/
 - https://www.securityjourney.com/
