@@ -6,8 +6,8 @@
 - https://www.securityjourney.com/
 - https://manicode.com/
 - https://vdalabs.com
-- CodeBashing
-- Hunter2
+- [CodeBashing](https://www.codebashing.com/)
+- https://www.veracode.com/products/security-labs was: Hunter2
 
 ## RE Reverse Engineering
 - https://hshrzd.wordpress.com/how-to-start/
@@ -58,13 +58,16 @@
 
 ## Books
 - Building Virtual Machine Labs: A Hands-On Guide by Mr. Tony V Robinson 
+- Cybersecurity Career Guide  https://www.manning.com/books/cybersecurity-career-guide
 
 ## YouTube
 - SQL Injection https://www.youtube.com/playlist?list=PLA0KjbvtokvdQTIQRfKbJQgWotf1XKJsy
 
 ## Resource Lists
+- Hack4Pancakes https://tisiphone.net/2015/10/12/starting-an-infosec-career-the-megamix-chapters-1-3/ and https://tisiphone.net/
 - https://www.yegsec.ca/resources/
 - http://opensecuritytraining.info/
+- 22 Hacking Sites To Practice Your Hacking Skills https://gist.github.com/numberwhun/d85075f4f63411bafa1c6e40e15e4c4b
 
 ## Containers / Kubernetes
 - https://www.youtube.com/watch?v=zGw_xKF47T0&app=desktop The Container Operator's Manual - Velocity NY 2018 @alicegoldfuss
