@@ -140,3 +140,6 @@
 #### VPN
 - https://github.com/StreisandEffect
 - https://github.com/trailofbits/algo
+
+# Conferences
+- https://infosec-conferences.com/
