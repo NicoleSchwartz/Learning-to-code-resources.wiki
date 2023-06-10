@@ -31,6 +31,7 @@
 - https://github.com/GirlsTakingOver/CTF-Circle-Resources
 - https://trailofbits.github.io/ctf/
 - https://kitctf.de/learning/ 
+- https://justhacking.com/
 
 ## Wireless CTF
 - https://www.youtube.com/channel/UCJhlW698__Zic9y3Jc3T99w
@@ -143,3 +144,66 @@
 
 # Conferences
 - https://infosec-conferences.com/
+- "Hacker Summer Camp" https://hackersummercamp.guide/
+- https://www.dianainitiative.org/
+- https://www.blackhat.com/
+- https://defcon.org/
+- Black Girls Hack SquadCon https://blackgirlshack.org/
+- Security BSides
+- Shmoocon
+- PancakesCon
+- BlueTeamCon
+- THOTCON
+- NOLA CON
+- RSA
+- Troopers.de
+- RaícesCon
+- Women’s Society of Cyberjutsu
+
+# Blogs & News
+- Schneier on Security
+- Dark Reading
+
+# Courses, Labs, Webinars
+- SANS
+- INE
+- Infosec Skills from Infosec Institute
+- Cybrary
+- PentesterLab
+- PortSwigger academy
+- SecureCodingDojo
+- Try Hack Me
+- Hack The Box
+- Offensive Security
+- Black Hills Information Security Antisyphon Training
+- The OSINTion
+
+# Communities
+- We hack Purple
+- Women's Society of Cyberjutsu
+- Black Girls Hack
+- BBWIC https://www.bbwic.com/
+- Raíces Cyber Org https://www.raicescyber.org/
+
+# Certification Guides
+- Paul Jerimy Certification Roadmap https://pauljerimy.com/security-certification-roadmap/
+
+# Podcasts
+- Security Now
+- Security Weekly
+- The CyberWire Daily
+- ISC storm center
+- Darknet Diaries
+- Risky Business
+
+# Email Newsletters
+- TL;DR Sec
+- Security Pills
+
+# Industry reports
+- Verizon (Data Breach Investigations Report)
+- Symantec (Internet Security Threat Report) 
+- Proofpoint threat report
+- IBM Cost Of Data Breach Report (was the Ponemon Cost of Ransomware Reports)
+- Coveware Quarterly Ransomware reports
+- WEF Global Risk Reports
