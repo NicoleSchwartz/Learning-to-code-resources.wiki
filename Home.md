@@ -17,6 +17,9 @@ Below is a list of resources (in person and online) that you can use to learn to
 ## HTML / Web Hosting ##
 <https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/HTML-and-Web-Hosting>
 
+## AWS ##
+https://github.com/jassics/security-study-plan/blob/main/aws-security-study-plan.md
+
 ## Books ##
 <https://github.com/NicoleSchwartz/Learning-to-code-resources/wiki/Books>
 
