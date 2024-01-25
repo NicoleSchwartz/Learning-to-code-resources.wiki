@@ -1,3 +1,14 @@
+## What Careers are there?
+- https://www.cyber.gc.ca/en/guidance/cyber-security-career-guide
+- https://www.manning.com/books/cybersecurity-career-guide
+- https://www.cyberseek.org/pathway.html
+- https://niccs.cisa.gov/workforce-development/cyber-career-pathways-tool
+- https://niccs.cisa.gov/education-training/cybersecurity-students
+- https://www.ukcybersecuritycouncil.org.uk/careers-and-learning/cyber-career-framework/
+- https://www.nist.gov/itl/applied-cybersecurity/nice/resources/career-pathways
+- https://www.cyberseek.org/
+- https://cyberireland.ie/career-map/
+
 ## General Infosec
 - https://teachyourselfinfosec.com/
 
@@ -217,3 +228,6 @@
 - IBM Cost Of Data Breach Report (was the Ponemon Cost of Ransomware Reports)
 - Coveware Quarterly Ransomware reports
 - WEF Global Risk Reports
+
+# Organizations
+- https://cyberinformedengineering.com/en/organizations
