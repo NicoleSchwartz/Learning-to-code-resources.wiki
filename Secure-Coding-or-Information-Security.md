@@ -231,3 +231,8 @@
 
 # Organizations
 - https://cyberinformedengineering.com/en/organizations
+
+# Incident Response Playbook Templates
+- https://www.incidentresponse.org/playbooks/
+- https://cyberalberta.ca/playbooks
+- https://github.com/austinsonger/Incident-Playbook/blob/main/Playbook-Template.md
