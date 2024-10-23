@@ -234,5 +234,8 @@
 
 # Incident Response Playbook Templates
 - https://www.incidentresponse.org/playbooks/
+- https://www.incidentresponse.org/resources/
 - https://cyberalberta.ca/playbooks
 - https://github.com/austinsonger/Incident-Playbook/blob/main/Playbook-Template.md
+- https://response.pagerduty.com/
+- https://gitlab.com/syntax-ir/playbooks
