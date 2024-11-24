@@ -8,6 +8,7 @@
 - https://www.nist.gov/itl/applied-cybersecurity/nice/resources/career-pathways
 - https://www.cyberseek.org/
 - https://cyberireland.ie/career-map/
+- https://pauljerimy.com/security-certification-roadmap/
 
 ## General Infosec
 - https://teachyourselfinfosec.com/
