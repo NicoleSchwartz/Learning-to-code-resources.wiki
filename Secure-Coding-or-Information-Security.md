@@ -36,8 +36,13 @@
 - https://twitter.com/MalwareTechBlog
 - https://www.patreon.com/MalwareTech/posts
 
-## IR
+## DFIR Digital Forensics and Incident Response / IR Incident Response
 - https://aboutdfir.com/challenges-ctfs/
+
+## GRC - Governance, Risk, and Compliance
+- https://purplesec.us/resources/cyber-security-policy-templates/
+- https://www.cisecurity.org/-/jssmedia/Project/cisecurity/cisecurity/data/media/img/uploads/2021/11/NIST-Cybersecurity-Framework-Policy-Template-Guide-v2111Online.pdf
+- https://www.cisecurity.org/controls/policy-templates
 
 ## XSS
 - https://unescape-room.jobertabma.nl/
