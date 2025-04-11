@@ -250,3 +250,7 @@
 - https://gitlab.com/syntax-ir/playbooks
 - https://github.com/Azure/Azure-Sentinel/tree/master
 - "Subreddit for CrowdStrike also has a lot of great stuff with the CQF (Cool Query Friday) flairs which contains sample usecase with rationale and step by steps, they migrate from splunk and falcon to humio/Logscale and falcon and are well done" guardiancosmos.bsky.social
+
+# K-12
+- https://wegotnextcyber.com/
+- https://girlswhocode.com/
