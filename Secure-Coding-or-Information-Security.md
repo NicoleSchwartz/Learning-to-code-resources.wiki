@@ -254,3 +254,16 @@
 # K-12
 - https://wegotnextcyber.com/
 - https://girlswhocode.com/
+
+# Vulnerability Databases
+- https://cve.mitre.org/
+- https://www.thecvefoundation.org/
+     - https://www.thecvefoundation.org/frequently-asked-questions
+     - https://openssf.org/blog/2025/04/23/vulnerability-enumeration-conundrum-an-open-source-perspective-on-cve-and-cwe/
+     - https://www.linkedin.com/pulse/trust-transparency-future-cve-program-jen-easterly-vcs9e/
+- https://osv.dev/
+     - https://ossf.github.io/osv-schema/
+- https://gcve.eu/
+- https://euvd.enisa.europa.eu/
+- https://vulnerability.circl.lu/
+- 
