@@ -266,4 +266,4 @@
 - https://gcve.eu/
 - https://euvd.enisa.europa.eu/
 - https://vulnerability.circl.lu/
-- 
+- VulnerableCode at: https://public.vulnerablecode.io/ aggregates vulns from many sources including an emphasis on upstream projects. The primary search (API or UI) is PURL-based, but you can also search by vulnerability.
