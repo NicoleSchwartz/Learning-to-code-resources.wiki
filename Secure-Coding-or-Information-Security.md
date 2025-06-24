@@ -9,6 +9,8 @@
 - https://www.cyberseek.org/
 - https://cyberireland.ie/career-map/
 - https://pauljerimy.com/security-certification-roadmap/
+- https://niccs.cisa.gov/tools/nice-framework
+- https://cybersn.com/45-cybersecurity-roles/
 
 ## General Infosec
 - https://teachyourselfinfosec.com/
