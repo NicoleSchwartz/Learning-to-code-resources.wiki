@@ -26,6 +26,9 @@
 - [CodeBashing](https://www.codebashing.com/)
 - https://www.veracode.com/products/security-labs was: Hunter2
 
+## IoT
+- https://www.linkedin.com/pulse/iot-hardware-hacking-resources-2025-version-andrew-bellini-qjevc/?trackingId=Js15qRGGTZG1PdgVcZ1HAg%3D%3D
+
 ## RE Reverse Engineering
 - https://hshrzd.wordpress.com/how-to-start/
 - https://www.reddit.com/r/ReverseEngineering/
