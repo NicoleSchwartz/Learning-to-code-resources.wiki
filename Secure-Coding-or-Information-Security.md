@@ -261,14 +261,37 @@
 - https://girlswhocode.com/
 
 # Vulnerability Databases
+
 - https://cve.mitre.org/
+- https://osv.dev/
+     - https://ossf.github.io/osv-schema/
 - https://www.thecvefoundation.org/
      - https://www.thecvefoundation.org/frequently-asked-questions
      - https://openssf.org/blog/2025/04/23/vulnerability-enumeration-conundrum-an-open-source-perspective-on-cve-and-cwe/
      - https://www.linkedin.com/pulse/trust-transparency-future-cve-program-jen-easterly-vcs9e/
-- https://osv.dev/
-     - https://ossf.github.io/osv-schema/
 - https://gcve.eu/
 - https://euvd.enisa.europa.eu/
 - https://vulnerability.circl.lu/
+- https://github.com/stevespringett/vulndb-data-mirror
+- https://github.com/stevespringett/nist-data-mirror
+- https://www.exploit-db.com/
+- https://vulert.com/vuln-db
+- https://advisories.gitlab.com/
+- https://github.com/advisories
+- https://debricked.com/vulnerability-database
+
+No longer available - 
+
+## Software Composition Analysis (SCA) or Dependency Analysis or Dependency Management or Component Analysis
+- https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools
+- https://owasp.org/www-project-dependency-check/
+- http://www.anchore.com/
+     - https://github.com/anchore/syft/
+     - https://github.com/anchore/grype/ Apache License Version 2.0
+- https://trivy.dev/
+     - https://github.com/aquasecurity/trivy Apache License Version 2.0
+- https://github.com/google/osv-scanner
+- https://github.com/hysnsec/awesome-sca
+
+## Vulnerable code
 - VulnerableCode at: https://public.vulnerablecode.io/ aggregates vulns from many sources including an emphasis on upstream projects. The primary search (API or UI) is PURL-based, but you can also search by vulnerability.
