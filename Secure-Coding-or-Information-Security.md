@@ -279,8 +279,7 @@
 - https://advisories.gitlab.com/
 - https://github.com/advisories
 - https://debricked.com/vulnerability-database
-
-No longer available - 
+- No longer available - https://github.com/snyk/vulnerabilitydb
 
 ## Software Composition Analysis (SCA) or Dependency Analysis or Dependency Management or Component Analysis
 - https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools
