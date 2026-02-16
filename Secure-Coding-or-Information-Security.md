@@ -281,6 +281,12 @@
 - https://debricked.com/vulnerability-database
 - No longer available - https://github.com/snyk/vulnerabilitydb
 
+## Identification - PURL - CPE
+- [purl2cpe](https://github.com/scanoss/purl2cpe): database of purls-to-cpes
+- [purl-registry](https://github.com/package-url/purl-registry): a new proposal/prototype for a c/c++ database that would keep track of them
+- PurlDB
+- [ecosyste.ms](http://ecosyste.ms/)
+
 ## Software Composition Analysis (SCA) or Dependency Analysis or Dependency Management or Component Analysis
 - https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools
 - https://owasp.org/www-project-dependency-check/
