@@ -59,41 +59,46 @@ https://www.linkedin.com/posts/alexbarady_the-claude-code-team-ships-faster-than
 
 ## Anaconda Prompting 101 Tips by Bryan Tucker
 
-The CARE Framework for Effective Prompts
+### The CARE Framework for Effective Prompts
 - Clear instruction: What do you want the AI to do?
 - Additional context: What background information is needed?
 - Response format: How should the information be presented?
 - Examples or constraints: What examples or limitations are needed?
 
-Prompt Components Checklist
+### Prompt Components Checklist
 [ ] Instruction: Clear directive stating what you want
+
 [ ] Context: Background information the AI needs
+
 [ ] Audience: Who the response is intended for
+
 [ ] Format: Structure/presentation of response
+
 [ ] Tone: Voice and style (professional, friendly, etc.)
+
 [ ] Length: Word/paragraph count constraints
+
 [ ] Examples: Sample outputs for guidance (when needed)
 
-Common Formatting Techniques
+### Common Formatting Techniques
 
-Role Assignment
-Act as a [role] who is [description].
+Role Assignment: Act as a [role] who is [description].
 
-Delimiters
+Delimiters: Summarize the text between triple quotes:
 
-Summarize the text between triple quotes:
-"""
-[Your text here]
-"""
 Structured Template
 
-TASK: [Task description]
-CONTEXT: [Background information]
-FORMAT: [Desired output format]
-TONE: [Appropriate tone]
-AUDIENCE: [Target audience]
+  TASK: [Task description]
 
-Before/After Examples
+  CONTEXT: [Background information]
+
+  FORMAT: [Desired output format]
+
+  TONE: [Appropriate tone]
+
+  AUDIENCE: [Target audience]
+
+### Before/After Examples
 
 "Write content about our product."
 
