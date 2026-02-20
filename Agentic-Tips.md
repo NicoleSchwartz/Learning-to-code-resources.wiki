@@ -82,11 +82,15 @@ https://www.linkedin.com/posts/alexbarady_the-claude-code-team-ships-faster-than
 
 ### Common Formatting Techniques
 
-Role Assignment: Act as a [role] who is [description].
+#### Role Assignment
 
-Delimiters: Summarize the text between triple quotes:
+Act as a [role] who is [description].
 
-Structured Template
+#### Delimiters
+
+Summarize the text between triple quotes:
+
+#### Structured Template
 
   TASK: [Task description]
 
