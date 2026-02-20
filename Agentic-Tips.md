@@ -45,21 +45,23 @@ https://x.com/bcherny/status/2017742741636321619
 https://www.linkedin.com/posts/alexbarady_the-claude-code-team-ships-faster-than-anyone-activity-7428045279842545664-3gu-/
 
 ### MLOps Community Lunch and Learn Notes
-- I kinda do something similar by asking, "what did you learn?" at the end of the session and have it update the AGENTS.md
-- https://www.reddit.com/r/ClaudeAI/comments/1qgccgs/25_claude_code_tips_from_11_months_of_intense_use/
-- https://github.com/chopratejas/headroom
+- https://claude.ai/public/artifacts/f8ff4f9c-addf-401e-ad06-90e07166f3b4
+- https://claude.ai/public/artifacts/76b32a4a-e0cd-4a1c-9c33-f716643bbdde
+- https://code.claude.com/docs/en/discover-plugins
+- https://code.claude.com/docs/en/memory
+- https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices
 - https://developers.openai.com/api/docs/guides/prompt-optimizer/
+- https://github.com/chopratejas/headroom
+- https://github.com/obra/superpowers/tree/main/skills/brainstorming
+- https://github.com/anthropics/skills/tree/main/skills/skill-creator
 - https://x.com/trq212/status/2017024445244924382
     - /plugin marketplace update claude-plugins-official
     - /plugin install playground@claude-plugins-official
-- https://github.com/anthropics/skills/tree/main/skills/skill-creator
-- https://code.claude.com/docs/en/discover-plugins
-- https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices
 - https://arxiv.org/pdf/2602.11988
-- https://github.com/obra/superpowers/tree/main/skills/brainstorming
 - https://medium.com/@bluudit/playwright-mcp-comprehensive-guide-to-ai-powered-browser-automation-in-2025-712c9fd6cffa
-- https://code.claude.com/docs/en/memory
 - https://blog.whiteprompt.com/the-claude-code-playbook-5-tips-worth-1000s-in-productivity-22489d67dd89
+- https://www.reddit.com/r/ClaudeAI/comments/1qgccgs/25_claude_code_tips_from_11_months_of_intense_use/
+- I kinda do something similar by asking, "what did you learn?" at the end of the session and have it update the AGENTS.md
 
 ## Anaconda Prompting 101 Tips by Bryan Tucker
 
