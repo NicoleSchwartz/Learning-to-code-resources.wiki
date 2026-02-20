@@ -56,3 +56,53 @@ MLOps Community Lunch and Learn Notes
 - https://arxiv.org/pdf/2602.11988
 - https://github.com/obra/superpowers/tree/main/skills/brainstorming
 - https://medium.com/@bluudit/playwright-mcp-comprehensive-guide-to-ai-powered-browser-automation-in-2025-712c9fd6cffa
+
+## Anaconda Tips by Bryan Tucker
+
+The CARE Framework for Effective Prompts
+- Clear instruction: What do you want the AI to do?
+- Additional context: What background information is needed?
+- Response format: How should the information be presented?
+- Examples or constraints: What examples or limitations are needed?
+
+Prompt Components Checklist
+[ ] Instruction: Clear directive stating what you want
+[ ] Context: Background information the AI needs
+[ ] Audience: Who the response is intended for
+[ ] Format: Structure/presentation of response
+[ ] Tone: Voice and style (professional, friendly, etc.)
+[ ] Length: Word/paragraph count constraints
+[ ] Examples: Sample outputs for guidance (when needed)
+
+Common Formatting Techniques
+
+Role Assignment
+Act as a [role] who is [description].
+
+Delimiters
+
+Summarize the text between triple quotes:
+"""
+[Your text here]
+"""
+Structured Template
+
+TASK: [Task description]
+CONTEXT: [Background information]
+FORMAT: [Desired output format]
+TONE: [Appropriate tone]
+AUDIENCE: [Target audience]
+
+Before/After Examples
+
+"Write content about our product."
+
+"Write a 300-word blog post about our inventory management software, highlighting its three main benefits for retail businesses. Use a conversational tone with short paragraphs."
+
+"Summarize this document."
+
+"Summarize this quarterly report in 5 bullet points, focusing on financial results and future projections. Include key statistics."
+
+"Fix this email."
+
+"Edit this customer service email for clarity, professionalism, and a supportive tone. Fix any grammatical errors while maintaining the original message."
