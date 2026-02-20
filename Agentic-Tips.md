@@ -56,6 +56,7 @@ https://www.linkedin.com/posts/alexbarady_the-claude-code-team-ships-faster-than
 - https://arxiv.org/pdf/2602.11988
 - https://github.com/obra/superpowers/tree/main/skills/brainstorming
 - https://medium.com/@bluudit/playwright-mcp-comprehensive-guide-to-ai-powered-browser-automation-in-2025-712c9fd6cffa
+- https://code.claude.com/docs/en/memory
 
 ## Anaconda Prompting 101 Tips by Bryan Tucker
 
