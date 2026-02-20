@@ -44,7 +44,7 @@ https://x.com/bcherny/status/2017742741636321619
 
 https://www.linkedin.com/posts/alexbarady_the-claude-code-team-ships-faster-than-anyone-activity-7428045279842545664-3gu-/
 
-MLOps Community Lunch and Learn Notes
+### MLOps Community Lunch and Learn Notes
 - I kinda do something similar by asking, "what did you learn?" at the end of the session and have it update the AGENTS.md
 - https://www.reddit.com/r/ClaudeAI/comments/1qgccgs/25_claude_code_tips_from_11_months_of_intense_use/
 - https://github.com/chopratejas/headroom
@@ -57,7 +57,7 @@ MLOps Community Lunch and Learn Notes
 - https://github.com/obra/superpowers/tree/main/skills/brainstorming
 - https://medium.com/@bluudit/playwright-mcp-comprehensive-guide-to-ai-powered-browser-automation-in-2025-712c9fd6cffa
 
-## Anaconda Tips by Bryan Tucker
+## Anaconda Prompting 101 Tips by Bryan Tucker
 
 The CARE Framework for Effective Prompts
 - Clear instruction: What do you want the AI to do?
