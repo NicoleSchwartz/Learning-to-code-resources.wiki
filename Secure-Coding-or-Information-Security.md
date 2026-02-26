@@ -1,4 +1,5 @@
 ## What Careers are there?
+- What is your ideal career based on your interests and skills? https://www.raicescyber.org/steps-to-build-cyber-career?sc=3902268371ea4a21a21926196422e190ac2b73269
 - https://www.cyber.gc.ca/en/guidance/cyber-security-career-guide
 - https://www.manning.com/books/cybersecurity-career-guide
 - https://www.cyberseek.org/pathway.html
