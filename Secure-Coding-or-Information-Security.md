@@ -262,6 +262,7 @@
 - https://girlswhocode.com/
 
 # Vulnerability Databases
+below are some of the most common public databases
 
 - https://cve.mitre.org/
 - https://osv.dev/
