@@ -1,3 +1,5 @@
+* https://browsergate.eu/
+
 * @NerdPyle
 Very important bookmark, IT peeps: https://docs.microsoft.com/en-us/previous-versions/windows/ …
 It's the archive all Win7/8, Windows Server 2012/2008/2003/R2, etc. info previously in TechNet. That legacy content isn't searchable from Google or Bing. It is searchable *on the archive pages* tho.
