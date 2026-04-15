@@ -178,6 +178,64 @@
 - https://github.com/StreisandEffect
 - https://github.com/trailofbits/algo
 
+#### LinkedIn Post
+https://www.linkedin.com/posts/marcelvelica_20-search-engines-hackers-use-that-google-activity-7443990371795222528-gSNu?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAEpsI4BeSUpdG4KDZfOlrD6huS_e3-wkIg
+
+Here’s the stack 👇
+
+🌐 Server & Internet Exposure
+
+Shodan → Discover exposed devices, open ports & services
+Censys → Map internet-facing assets in depth
+ONYPHE → Real-time cyber intelligence feeds
+IVRE → Advanced network recon & mapping
+
+🔍 Dorking (Still Powerful)
+Google Search → Elite results come from elite queries
+Most people don’t fail at tools they fail at search logic.
+
+📡 WiFi Intelligence
+
+WiGLE → Track and map global WiFi networks
+
+Threat Intelligence Platforms
+
+BinaryEdge
+GreyNoise
+FOFA
+ZoomEye
+LeakIX
+[urlscan.io](http://urlscan.io/)
+SOCRadar
+Pulsedive
+
+ Find leaks, exposed dashboards, and shadow assets before attackers do.
+
+📧 OSINT & Email Discovery
+
+Hunter → Find emails tied to domains
+Intelligence X → Search leaks, domains & deep web data
+
+Attack Surface Discovery
+
+Netlas
+FullHunt
+BinaryEdge
+
+Code & Web Intelligence
+
+[grep.app](http://grep.app/) → Search across open-source code instantly
+Searchcode
+PublicWWW
+
+Developers leak more data than they think.
+
+Certificates & Infra Mapping
+[crt.sh](http://crt.sh/) → Discover subdomains & cert history
+
+🛡️ Vulnerability Intelligence
+Vulners → CVEs, exploits & correlations
+
 # Conferences
 - https://infosec-conferences.com/
 - "Hacker Summer Camp" https://hackersummercamp.guide/
