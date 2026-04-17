@@ -1,5 +1,10 @@
 - https://linas.substack.com/p/claudecowork
 
+### Getting Claude Desktop to be able to write files locally
+- https://www.youtube.com/watch?v=4zxTpmKm36E&t=46s
+- https://nodejs.org/en/download
+- https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool
+
 ### MLOps Community Lunch and Learn Notes March 2026
 - https://claude.ai/public/artifacts/f8ff4f9c-addf-401e-ad06-90e07166f3b4
 - https://claude.ai/public/artifacts/76b32a4a-e0cd-4a1c-9c33-f716643bbdde
