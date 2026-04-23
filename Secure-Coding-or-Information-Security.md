@@ -363,101 +363,60 @@ below are some of the most common public databases
 
 ## SBOM - Software Bill of Materials
 
-About
+### About
 
-https://fossa.com/blog/sbom-formats-compared-explained/ 
+* https://fossa.com/blog/sbom-formats-compared-explained/ 
 
-CycloneDX
+### CycloneDX
 
-https://github.com/CycloneDX/cyclonedx-python 
+* https://github.com/CycloneDX/cyclonedx-python 
+* https://cyclonedx.org/ 
+* https://cyclonedx.org/tool-center/ 
+* https://cyclonedx.org/specification/overview/ 
 
-https://cyclonedx.org/ 
+### SPDX
 
-https://cyclonedx.org/tool-center/ 
+* https://spdx.dev/ 
+* https://spdx.dev/use/spdx-tools/ 
+* https://spdx.dev/use/specifications/ 
 
-https://cyclonedx.org/specification/overview/ 
+### Supporting Tools
 
-SPDX
+* https://www.sigstore.dev/ 
 
-https://spdx.dev/ 
+### OpenSSF
 
-https://spdx.dev/use/spdx-tools/ 
+* https://openssf.org/technical-initiatives/sbom-tools/ 
+* https://guac.sh/ 
+* https://github.com/protobom/protobom
+* https://github.com/bomctl/bomctl
 
-https://spdx.dev/use/specifications/ 
+### SBOM Generation
 
-Anaconda
+* https://github.com/anchore/syft 
+* https://github.com/anchore/sbom-action 
+* https://github.com/psastras/sbom-rs 
+* https://github.com/anthonyharrison/sbom4python 
+* https://github.com/anthonyharrison/lib4sbom
 
-https://github.com/anaconda/security-hub/blob/main/.github/workflows/code-dependency-generator.yml 
+### Other
 
-https://anaconda.atlassian.net/wiki/spaces/SP/pages/4286775387 
+* https://gist.github.com/mlieberman85/cb0ed7b600efb211dce0633e2c392626 
+* https://kccnceu2026.sched.com/event/2CW7Q
 
-Supporting Tools
+### Open Chain
 
-https://www.sigstore.dev/ 
+* https://openchainproject.org/ 
+* https://openchainproject.org/news/2026/04/03/public-comment-period-sbom-document-quality-guide-ends-31st-may-2026 
 
-OpenSSF
+### CISA
 
-https://openssf.org/technical-initiatives/sbom-tools/ 
+* https://www.cisa.gov/sites/default/files/2023-04/sbom-types-document-508c.pdf
+* [https://www.cisa.gov/sites/default/files/2024-10/SBOM Framing Software Component Transparency 2024.pdf#:~:text=An SBOM is a formal%2C machine-readable inventory,access-restricted to protect proprietary or sensitive information](https://www.cisa.gov/sites/default/files/2024-10/SBOM%20Framing%20Software%20Component%20Transparency%202024.pdf#:~:text=An%20SBOM%20is%20a%20formal%2C%20machine%2Dreadable%20inventory,access%2Drestricted%20to%20protect%20proprietary%20or%20sensitive%20information)
 
-https://guac.sh/ 
+### GitHub
 
-note that if we generate SPDX or Cyclone i'd want to be able to use https://github.com/protobom/protobom  and/or https://github.com/bomctl/bomctl  so we can produce both
-
-SBOM Generation
-
-https://github.com/anchore/syft 
-
-https://github.com/anchore/sbom-action 
-
-https://github.com/psastras/sbom-rs 
-
-https://github.com/anthonyharrison/sbom4python 
-
-https://github.com/anthonyharrison/lib4sbom
-
-Other
-
-https://gist.github.com/mlieberman85/cb0ed7b600efb211dce0633e2c392626 
-
-https://kccnceu2026.sched.com/event/2CW7Q
-
-Open Chain
-
-https://openchainproject.org/ 
-
-https://openchainproject.org/news/2026/04/03/public-comment-period-sbom-document-quality-guide-ends-31st-may-2026 
-
-CISA
-
-https://www.cisa.gov/sites/default/files/2023-04/sbom-types-document-508c.pdf
-
-[https://www.cisa.gov/sites/default/files/2024-10/SBOM Framing Software Component Transparency 2024.pdf#:~:text=An SBOM is a formal%2C machine-readable inventory,access-restricted to protect proprietary or sensitive information](https://www.cisa.gov/sites/default/files/2024-10/SBOM%20Framing%20Software%20Component%20Transparency%202024.pdf#:~:text=An%20SBOM%20is%20a%20formal%2C%20machine%2Dreadable%20inventory,access%2Drestricted%20to%20protect%20proprietary%20or%20sensitive%20information)
-
-GitHub
-
-https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/establish-provenance-and-integrity/exporting-a-software-bill-of-materials-for-your-repository
-
-https://github.blog/enterprise-software/governance-and-compliance/introducing-self-service-sboms/ 
-
-https://docs.github.com/en/rest/dependency-graph/sboms?apiVersion=2022-11-28#export-a-software-bill-of-materials-sbom-for-a-repository
-
-https://andrewlock.net/creating-sbom-attestations-in-github-actions/ 
-
-Notes
-
-Observable-Python = CycloneDX
-
-version and hash etc [py-spy & friends] "component" "type:library"
-
-range [pytest & friends] Cyclone DX "component" "type:library" and IsExternal
-
-Observable-Python = SPDX
-
-version and hash etc [py-spy & friends] SPDX "SoftwareArtifact" : "Package" or "Library" with "SoftwarePurpose" : "requirement" relationship: contains: The from Element contains each to Element.
-
-range [pytest & friends] SPDX "SoftwareArtifact" : "Package" "SoftwarePurpose" : "requirement" relationship: dependsOn: The from Element depends on each to Element, during a LifecycleScopeType period.
-
-SPDX unsure Package or Source?
-spdx "source The Element is a single or a collection of source files." (edited) 
-
-Any of the following non-limiting examples may be (but are not required to be) represented in SPDX as a package: • a tarball, zip file or other archive • a directory or sub-directory • a separately distributed piece of software which another Package or File uses or depends upon (e.g., a Python package, a Go module, …) • a container image, and/or each image layer within a container image • a collection of one or more sub-packages • a Git repository snapshot from a particular point in time
+* https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/establish-provenance-and-integrity/exporting-a-software-bill-of-materials-for-your-repository
+* https://github.blog/enterprise-software/governance-and-compliance/introducing-self-service-sboms/ 
+* https://docs.github.com/en/rest/dependency-graph/sboms?apiVersion=2022-11-28#export-a-software-bill-of-materials-sbom-for-a-repository
+* https://andrewlock.net/creating-sbom-attestations-in-github-actions/ 
