@@ -1,4 +1,6 @@
 - https://linas.substack.com/p/claudecowork
+- https://github.com/sjsyrek/design-council
+- https://github.com/ZhixiangLuo/10xProductivity
 
 ### Getting Claude Desktop to be able to write files locally
 - https://www.youtube.com/watch?v=4zxTpmKm36E&t=46s
