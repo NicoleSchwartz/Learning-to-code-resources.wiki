@@ -2,6 +2,9 @@
 - https://github.com/sjsyrek/design-council
 - https://github.com/ZhixiangLuo/10xProductivity
 
+### Skills
+- https://drive.google.com/file/d/1m4sl_3imq1AoFekBpH4O9WZjyq_54St0/view?urlhash=Swpl&mt=ikG42k7je51CV01jtus2KzzdrrF-fUG1JuMrwXDcFi1jvr-a1uHlwfA8rNEAX9_8DVetaEzL8TvFK6UBrOCyRb_RVGUmauLNqeFktpjzScFJHIb8SPMRPdMNC1Wzp63UE4_U576zdLrfo6krGAemsBZ1cFZwqjIc&isSdui=true
+
 ### Getting Claude Desktop to be able to write files locally
 - https://www.youtube.com/watch?v=4zxTpmKm36E&t=46s
 - https://nodejs.org/en/download
