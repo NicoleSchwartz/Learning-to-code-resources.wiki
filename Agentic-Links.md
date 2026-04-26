@@ -3,6 +3,7 @@
 - https://github.com/ZhixiangLuo/10xProductivity
 
 ### Skills
+- https://github.com/trailofbits/skills
 - https://drive.google.com/file/d/1m4sl_3imq1AoFekBpH4O9WZjyq_54St0/view?urlhash=Swpl&mt=ikG42k7je51CV01jtus2KzzdrrF-fUG1JuMrwXDcFi1jvr-a1uHlwfA8rNEAX9_8DVetaEzL8TvFK6UBrOCyRb_RVGUmauLNqeFktpjzScFJHIb8SPMRPdMNC1Wzp63UE4_U576zdLrfo6krGAemsBZ1cFZwqjIc&isSdui=true
 
 ### Getting Claude Desktop to be able to write files locally
@@ -28,3 +29,6 @@
 - https://blog.whiteprompt.com/the-claude-code-playbook-5-tips-worth-1000s-in-productivity-22489d67dd89
 - https://www.reddit.com/r/ClaudeAI/comments/1qgccgs/25_claude_code_tips_from_11_months_of_intense_use/
 - I kinda do something similar by asking, "what did you learn?" at the end of the session and have it update the AGENTS.md
+
+### Becoming AI Native
+- https://blog.trailofbits.com/2026/03/31/how-we-made-trail-of-bits-ai-native-so-far/
