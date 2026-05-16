@@ -3,6 +3,7 @@
 - https://github.com/ZhixiangLuo/10xProductivity
 
 ### Skills
+- https://github.com/NateBJones-Projects/OB1 "The infrastructure layer for your thinking. One database, one AI gateway, one chat channel. Any AI you use can plug in. No middleware, no SaaS chains, no Zapier. This isn't a notes app. It's a database with vector search and an open protocol — built so that every AI tool you use shares the same persistent memory of you. Claude, ChatGPT, Cursor, Claude Code, whatever ships next month. One brain. All of them."
 - https://github.com/trailofbits/skills
 - https://drive.google.com/file/d/1m4sl_3imq1AoFekBpH4O9WZjyq_54St0/view?urlhash=Swpl&mt=ikG42k7je51CV01jtus2KzzdrrF-fUG1JuMrwXDcFi1jvr-a1uHlwfA8rNEAX9_8DVetaEzL8TvFK6UBrOCyRb_RVGUmauLNqeFktpjzScFJHIb8SPMRPdMNC1Wzp63UE4_U576zdLrfo6krGAemsBZ1cFZwqjIc&isSdui=true
 
