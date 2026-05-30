@@ -12,6 +12,7 @@
 - https://pauljerimy.com/security-certification-roadmap/
 - https://niccs.cisa.gov/tools/nice-framework
 - https://cybersn.com/45-cybersecurity-roles/
+- https://rafeeqrehman.com/2026/04/11/ciso-mindmap-2026-what-do-infosec-professionals-really-do/ CISO MindMap 2026: What do InfoSec Professionals Really Do?
 
 ## General Infosec
 - https://teachyourselfinfosec.com/
