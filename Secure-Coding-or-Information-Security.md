@@ -43,8 +43,26 @@
 - https://twitter.com/MalwareTechBlog
 - https://www.patreon.com/MalwareTech/posts
 
-## DFIR Digital Forensics and Incident Response / IR Incident Response
+## DFIR Digital Forensics and Incident Response (IR)
 - https://aboutdfir.com/challenges-ctfs/
+
+### Incident Response Standards
+- NIST https://csrc.nist.gov/pubs/sp/800/61/r3/final
+- October 2025: CREST Cybersecurity Incident Management Guide 
+  - https://www.crest-approved.org/articles-and-white-papers/ 
+  - https://www.crest-approved.org/wp-content/uploads/2025/10/2025_Cybersecurity-Incident-Management-Guide_Update_v1.0.pdf
+- AU https://www.cyber.gov.au/business-government/detecting-responding-to-threats/cyber-security-incident-response/cyber-security-incident-response-planning-practitioner-guidance
+
+### Incident Response Playbook Templates
+- https://www.incidentresponse.org/playbooks/
+- https://www.incidentresponse.org/resources/
+- https://cyberalberta.ca/playbooks
+- https://github.com/austinsonger/Incident-Playbook/blob/main/Playbook-Template.md
+- https://response.pagerduty.com/
+- https://gitlab.com/syntax-ir/playbooks
+- https://github.com/Azure/Azure-Sentinel/tree/master
+- "Subreddit for CrowdStrike also has a lot of great stuff with the CQF (Cool Query Friday) flairs which contains sample usecase with rationale and step by steps, they migrate from splunk and falcon to humio/Logscale and falcon and are well done" guardiancosmos.bsky.social
+
 
 ## GRC - Governance, Risk, and Compliance
 - https://purplesec.us/resources/cyber-security-policy-templates/
@@ -305,16 +323,6 @@ Vulners → CVEs, exploits & correlations
 
 # Organizations
 - https://cyberinformedengineering.com/en/organizations
-
-# Incident Response Playbook Templates
-- https://www.incidentresponse.org/playbooks/
-- https://www.incidentresponse.org/resources/
-- https://cyberalberta.ca/playbooks
-- https://github.com/austinsonger/Incident-Playbook/blob/main/Playbook-Template.md
-- https://response.pagerduty.com/
-- https://gitlab.com/syntax-ir/playbooks
-- https://github.com/Azure/Azure-Sentinel/tree/master
-- "Subreddit for CrowdStrike also has a lot of great stuff with the CQF (Cool Query Friday) flairs which contains sample usecase with rationale and step by steps, they migrate from splunk and falcon to humio/Logscale and falcon and are well done" guardiancosmos.bsky.social
 
 # K-12
 - https://wegotnextcyber.com/
