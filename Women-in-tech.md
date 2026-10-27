@@ -1,0 +1,1 @@
+https://www.reddit.com/r/womenintech/comments/1xg2as4/career_resource_library_for_women_in_tech/
